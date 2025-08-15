@@ -1,0 +1,59 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+venv/
+env/
+
+# Build / Temp
+dist/
+build/
+temp/
+tmp/
+.cache/
+.out/
+
+# Logs
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Image/Output files
+outputs/
+generated/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+
+# Certificates JSON backups
+certificates_backup.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Environment configs
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

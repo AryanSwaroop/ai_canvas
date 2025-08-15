@@ -1,0 +1,1522 @@
+[
+    {
+        "size": "1100x768 px",
+        "background": "subtle white textured paper with light watercolor paint strokes, evenly blended, no harsh edges",
+        "primary_color": "#4B0082",
+        "secondary_color": "#FFD700",
+        "border": "2-inch diagonal gold stripe with thin purple stripe inside",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#FFD700",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#4B0082"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "cream parchment with faint floral patterns, evenly blended, no harsh edges",
+        "primary_color": "#2C3E50",
+        "secondary_color": "#E67E22",
+        "border": "thin double-line border in primary and secondary colors",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#E67E22",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#2C3E50"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "white with gradient fade from top to bottom, evenly blended, no harsh edges",
+        "primary_color": "#8E44AD",
+        "secondary_color": "#F1C40F",
+        "border": "ornamental corner flourishes in gold",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#F1C40F",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#8E44AD"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "light grey linen texture, evenly blended, no harsh edges",
+        "primary_color": "#1ABC9C",
+        "secondary_color": "#2C3E50",
+        "border": "bold gradient stripe border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#2C3E50",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#1ABC9C"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "off-white marble texture, evenly blended, no harsh edges",
+        "primary_color": "#34495E",
+        "secondary_color": "#E74C3C",
+        "border": "thin dashed decorative border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#E74C3C",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#34495E"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "pastel pink and cream watercolor wash, evenly blended, no harsh edges",
+        "primary_color": "#9B59B6",
+        "secondary_color": "#F39C12",
+        "border": "solid border with embossed corners",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#F39C12",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#9B59B6"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "sky blue watercolor texture, evenly blended, no harsh edges",
+        "primary_color": "#16A085",
+        "secondary_color": "#2980B9",
+        "border": "minimalist single-color border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#2980B9",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#16A085"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "white with abstract geometric faint patterns, evenly blended, no harsh edges",
+        "primary_color": "#D35400",
+        "secondary_color": "#2C3E50",
+        "border": "double thick and thin line border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#2C3E50",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#D35400"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "beige with faint leaf patterns, evenly blended, no harsh edges",
+        "primary_color": "#7F8C8D",
+        "secondary_color": "#27AE60",
+        "border": "fancy art deco border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#27AE60",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#7F8C8D"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "light gold metallic texture, evenly blended, no harsh edges",
+        "primary_color": "#C0392B",
+        "secondary_color": "#F1C40F",
+        "border": "thin wavy border in primary color",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#F1C40F",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#C0392B"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "subtle white textured paper with light watercolor paint strokes, evenly blended, no harsh edges",
+        "primary_color": "#2980B9",
+        "secondary_color": "#E67E22",
+        "border": "2-inch diagonal gold stripe with thin purple stripe inside",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#E67E22",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#2980B9"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "cream parchment with faint floral patterns, evenly blended, no harsh edges",
+        "primary_color": "#27AE60",
+        "secondary_color": "#34495E",
+        "border": "thin double-line border in primary and secondary colors",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#34495E",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#27AE60"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "white with gradient fade from top to bottom, evenly blended, no harsh edges",
+        "primary_color": "#E74C3C",
+        "secondary_color": "#8E44AD",
+        "border": "ornamental corner flourishes in gold",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#8E44AD",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#E74C3C"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "light grey linen texture, evenly blended, no harsh edges",
+        "primary_color": "#F39C12",
+        "secondary_color": "#16A085",
+        "border": "bold gradient stripe border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#16A085",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#F39C12"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "off-white marble texture, evenly blended, no harsh edges",
+        "primary_color": "#2ECC71",
+        "secondary_color": "#E74C3C",
+        "border": "thin dashed decorative border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#E74C3C",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#2ECC71"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "pastel pink and cream watercolor wash, evenly blended, no harsh edges",
+        "primary_color": "#1ABC9C",
+        "secondary_color": "#F39C12",
+        "border": "solid border with embossed corners",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#F39C12",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#1ABC9C"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "sky blue watercolor texture, evenly blended, no harsh edges",
+        "primary_color": "#8E44AD",
+        "secondary_color": "#2ECC71",
+        "border": "minimalist single-color border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#2ECC71",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#8E44AD"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "white with abstract geometric faint patterns, evenly blended, no harsh edges",
+        "primary_color": "#34495E",
+        "secondary_color": "#F1C40F",
+        "border": "double thick and thin line border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#F1C40F",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#34495E"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "beige with faint leaf patterns, evenly blended, no harsh edges",
+        "primary_color": "#2C3E50",
+        "secondary_color": "#27AE60",
+        "border": "fancy art deco border",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#27AE60",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#2C3E50"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    },
+    {
+        "size": "1100x768 px",
+        "background": "light gold metallic texture, evenly blended, no harsh edges",
+        "primary_color": "#9B59B6",
+        "secondary_color": "#C0392B",
+        "border": "thin wavy border in primary color",
+        "seal": {
+            "color": "gold",
+            "diameter": "3-inch",
+            "shading": "realistic",
+            "ribbons": {
+                "color": "#C0392B",
+                "count": 2
+            }
+        },
+        "fonts": {
+            "title": {
+                "family": "Times New Roman",
+                "weight": "bold",
+                "case": "uppercase",
+                "size": "60pt",
+                "color": "#9B59B6"
+            },
+            "subtitle": {
+                "family": "Georgia",
+                "style": "italic",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "name": {
+                "family": "Edwardian Script ITC",
+                "style": "cursive",
+                "size": "40pt",
+                "color": "#000000",
+                "underline": "1px solid black"
+            },
+            "body": {
+                "family": "Georgia",
+                "size": "24pt",
+                "color": "#000000"
+            },
+            "course": {
+                "family": "Georgia",
+                "weight": "bold",
+                "style": "italic",
+                "size": "32pt",
+                "color": "#000000"
+            },
+            "org": {
+                "family": "Georgia",
+                "weight": "bold",
+                "size": "28pt",
+                "color": "#000000"
+            },
+            "sign_label": {
+                "family": "Georgia",
+                "size": "20pt",
+                "color": "#000000"
+            }
+        },
+        "layout": {
+            "spacing": "consistent, no overlaps",
+            "alignment": "centered for all text",
+            "margins": "1-inch all around",
+            "signatures": {
+                "left": {
+                    "label": "Company Founder",
+                    "position": "bottom-left"
+                },
+                "right": {
+                    "label": "Manager",
+                    "position": "bottom-right"
+                }
+            }
+        }
+    }
+]
