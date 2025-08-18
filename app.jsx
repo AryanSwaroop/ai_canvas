@@ -1,7 +1,28 @@
 import React, { useState, useRef, useEffect } from "react";
 import { fabric } from "fabric";
-import { motion } from "framer-motion";
-import { Download, Wand2 } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Download, Wand2, Sparkles } from "lucide-react";
+
+// Animation variants
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1,
+      delayChildren: 0.1
+    }
+  }
+};
+
+const itemVariants = {
+  hidden: { y: 20, opacity: 0 },
+  visible: {
+    y: 0,
+    opacity: 1,
+    transition: { type: 'spring', stiffness: 100 }
+  }
+};
 
 export default function FabricGeminiTemplate() {
   const canvasRef = useRef(null);
@@ -123,34 +144,103 @@ export default function FabricGeminiTemplate() {
   };
 
   return (
-    <div className="p-6 flex flex-col items-center gap-4">
-      <motion.h1 className="text-2xl font-bold">Fabric.js Template Generator</motion.h1>
-      
-      <textarea
-        value={prompt}
-        onChange={(e) => setPrompt(e.target.value)}
-        placeholder="Describe your template..."
-        className="border rounded p-2 w-full max-w-lg h-24"
-      />
-
-      <div className="flex gap-2">
-        <button
-          onClick={() => generateTemplate(prompt)}
-          disabled={loading}
-          className="bg-blue-500 text-white px-4 py-2 rounded flex items-center gap-2"
+    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 p-6">
+      <motion.div 
+        className="max-w-4xl mx-auto"
+        variants={containerVariants}
+        initial="hidden"
+        animate="visible"
+      >
+        <motion.div 
+          className="text-center mb-8"
+          variants={itemVariants}
         >
-          <Wand2 size={18} /> {loading ? "Generating..." : "Generate"}
-        </button>
-        <button
-          onClick={exportPNG}
-          disabled={!exportReady}
-          className="bg-green-500 text-white px-4 py-2 rounded flex items-center gap-2"
-        >
-          <Download size={18} /> Export PNG
-        </button>
-      </div>
+          <h1 className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600 mb-2">
+            Certificate Generator
+          </h1>
+          <p className="text-gray-600">Create beautiful certificates in seconds</p>
+        </motion.div>
 
-      <canvas ref={canvasRef} className="border shadow" />
+        <motion.div 
+          className="bg-white rounded-2xl shadow-xl p-6 mb-8 backdrop-blur-sm bg-white/70"
+          variants={itemVariants}
+        >
+          <div className="space-y-6">
+            <div>
+              <label htmlFor="prompt" className="block text-sm font-medium text-gray-700 mb-2">
+                Certificate Text
+              </label>
+              <textarea
+                id="prompt"
+                value={prompt}
+                onChange={(e) => setPrompt(e.target.value)}
+                placeholder="Enter the text for your certificate..."
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all duration-200 resize-none h-32"
+                rows={4}
+              />
+            </div>
+
+            <div className="flex flex-wrap gap-3 justify-center">
+              <motion.button
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.98 }}
+                onClick={() => generateTemplate(prompt)}
+                disabled={loading}
+                className={`px-6 py-3 rounded-xl font-medium flex items-center gap-2 transition-all duration-200 ${
+                  loading 
+                    ? 'bg-gray-300 cursor-not-allowed' 
+                    : 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white hover:shadow-lg hover:shadow-indigo-200'
+                }`}
+              >
+                <Wand2 size={18} className={loading ? 'animate-pulse' : ''} />
+                {loading ? 'Creating...' : 'Generate Certificate'}
+              </motion.button>
+
+              <motion.button
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.98 }}
+                onClick={exportPNG}
+                disabled={!exportReady}
+                className={`px-6 py-3 rounded-xl font-medium flex items-center gap-2 transition-all duration-200 ${
+                  !exportReady
+                    ? 'bg-gray-200 text-gray-500 cursor-not-allowed'
+                    : 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white hover:shadow-lg hover:shadow-emerald-200'
+                }`}
+              >
+                <Download size={18} />
+                Export as PNG
+              </motion.button>
+            </div>
+          </div>
+        </motion.div>
+
+        <motion.div 
+          className="bg-white rounded-2xl shadow-xl overflow-hidden backdrop-blur-sm bg-white/70"
+          variants={itemVariants}
+        >
+          <div className="p-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500">
+            <canvas 
+              ref={canvasRef} 
+              className="w-full h-auto max-h-[500px] object-contain bg-white"
+              style={{ aspectRatio: '3/2' }}
+            />
+          </div>
+          {!prompt && (
+            <div className="p-8 text-center text-gray-500">
+              <Sparkles className="mx-auto h-12 w-12 text-purple-300 mb-3" />
+              <p>Your certificate will appear here</p>
+              <p className="text-sm mt-1">Enter some text and click "Generate Certificate"</p>
+            </div>
+          )}
+        </motion.div>
+
+        <motion.div 
+          className="mt-8 text-center text-sm text-gray-500"
+          variants={itemVariants}
+        >
+          <p>Made with ❤️ using Fabric.js and React</p>
+        </motion.div>
+      </motion.div>
     </div>
   );
 }
