@@ -17,7 +17,19 @@ export default function FabricGeminiTemplate() {
       backgroundColor: "#f3f4f6",
       width: 600,
       height: 400,
+      renderOnAddRemove: true,
+      preserveObjectStacking: true,
+      centeredScaling: true,
+      centeredRotation: true
     });
+    
+    // Set up container styles
+    const container = canvas.wrapperEl;
+    if (container) {
+      container.style.margin = '0 auto';
+      container.style.display = 'block';
+    }
+    
     fabricCanvas.current = canvas;
     return () => canvas.dispose();
   }, []);
@@ -28,35 +40,45 @@ export default function FabricGeminiTemplate() {
     setLoading(true);
 
     try {
-      // Fake Gemini call for demo — replace with real Gemini API
-      // Response should contain valid Fabric.js JSON string
-      const fabricJSON = JSON.stringify({
-        version: "5.2.4",
-        objects: [
-          {
-            type: "rect",
-            left: 100,
-            top: 100,
-            width: 200,
-            height: 100,
-            fill: "orange",
-          },
-          {
-            type: "text",
-            left: 120,
-            top: 130,
-            text: userPrompt,
-            fontSize: 20,
-            fill: "#000",
-          },
-        ],
+      const canvas = fabricCanvas.current;
+      const canvasWidth = 600;
+      const canvasHeight = 400;
+      
+      // Clear existing objects
+      canvas.clear();
+      
+      // Create text with center origin
+      const text = new fabric.Text(userPrompt, {
+        fontFamily: 'Arial',
+        fontSize: 40,
+        fontWeight: 'bold',
+        fill: '#000',
+        originX: 'center',
+        originY: 'middle',
+        textAlign: 'center',
+        left: canvasWidth / 2,
+        top: canvasHeight / 2,
+        selectable: false
       });
-
-      fabricCanvas.current.loadFromJSON(fabricJSON, () => {
-        fabricCanvas.current.renderAll();
-        setExportReady(true);
-        setLoading(false);
-      });
+      
+      // Scale text if too wide
+      const maxTextWidth = canvasWidth * 0.9;
+      if (text.width > maxTextWidth) {
+        text.scaleToWidth(maxTextWidth);
+      }
+      
+      // Add text to canvas
+      canvas.add(text);
+      
+      // Center the text in the viewport
+      canvas.viewportCenterObject(text);
+      
+      // Force re-render
+      canvas.renderAll();
+      
+      setExportReady(true);
+      setLoading(false);
+      
     } catch (err) {
       console.error("Template generation failed:", err);
       setLoading(false);

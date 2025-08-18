@@ -35,18 +35,6 @@ logs/
 *.seed
 *.pid.lock
 
-# Image/Output files
-outputs/
-generated/
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.svg
-
-# Certificates JSON backups
-certificates_backup.json
-
 # IDE / Editor
 .vscode/
 .idea/
